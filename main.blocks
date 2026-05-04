@@ -1,1 +1,18 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="Z=Jr7|dZ_1?8i}$JpGW5" x="0" y="0"></block></xml>
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="HNr*aXdWpD;-1+A$sPp0">mySprite</variable><variable type="KIND_SpriteKind" id="1M$!)lEkBwvb3|`QmYwd">Player</variable><variable type="KIND_SpriteKind" id="=Pi.WS|bh~4tB0tojn6B">Projectile</variable><variable type="KIND_SpriteKind" id="aJrbyZuBej6@@$6i+usz">Food</variable><variable type="KIND_SpriteKind" id="_R*lJ5mloRk2%#On!wJE">Enemy</variable></variables><block type="pxt-on-start" id="Z=Jr7|dZ_1?8i}$JpGW5" x="18" y="46"><statement name="HANDLER"><block type="gamesetbackgroundcolor" id="Vcu=3amo|BDsh!v$ca/k"><value name="color"><shadow type="colorindexpicker" id="Dla-*#`sKiT,=AQiE}Tb"><field name="index">5</field></shadow></value><next><block type="variables_set" id="h9vVU8+C5l-*oW{iHGaZ"><field name="VAR" id="HNr*aXdWpD;-1+A$sPp0">mySprite</field><value name="VALUE"><shadow type="math_number" id="[-o=,u6@r,-iAP}cNj2U"><field name="NUM">0</field></shadow><block type="spritescreate" id="{d::5%[M*FMB|pBPnxaK"><value name="img"><shadow type="screen_image_picker" id="ff=rt-WyKW{tZV(Pt9Fq"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . 3 3 3 . . . . . . . 
+. . . . 3 3 3 3 3 3 . . . . . . 
+. . . . . 3 3 3 3 3 3 3 . . . . 
+. . . . 3 3 3 3 3 3 3 3 . . . . 
+. . . . 3 3 3 3 3 3 . . . . . . 
+. . . . 3 3 3 3 3 . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="f:!RpC)v)yNi#DuL$_pJ"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="game_control_sprite" id="sd_8vV(V:|lv0MDMy%F)"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="2" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="u:/~Maxnyt{#i[{+D/y,"><field name="VAR" id="HNr*aXdWpD;-1+A$sPp0">mySprite</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="pMLVI!3?mqGS:$Cd}_iH"><field name="speed">100</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="Q[WgbH:MN8}UHt{A:WxQ"><field name="speed">100</field></shadow></value></block></next></block></next></block></statement></block></xml>
