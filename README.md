@@ -1,6 +1,13 @@
  
 
 
+## Dice Roller (MakeCode Arcade)
+
+This project is a simple dice roller app.
+
+- Press **A** (or **B**) to roll a 6-sided dice.
+- The dice face updates each roll and shows the rolled value.
+
 > Open this page at [https://jozefvrabel.github.io/test1/](https://jozefvrabel.github.io/test1/)
 
 ## Use as Extension
